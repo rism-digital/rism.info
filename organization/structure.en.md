@@ -10,14 +10,6 @@ The Répertoire International des Sources Musicales (RISM) - International Inven
 
 RISM was founded in Paris in 1952 and is the largest and only international organization that documents written musical sources. RISM records _what_ exists and _where_ it can be found. As a result, by virtue of being cataloged in a comprehensive inventory, music traditions are protected while also being made available to musicologists and musicians alike. Such work is thus not an end in itself, but leads directly to practical applications.
 
-
-Read more on [Wikipedia](https://en.wikipedia.org/wiki/R%C3%A9pertoire_International_des_Sources_Musicales){:blank} in over 15 languages.
-
-[Presentation](http://www.bnportugal.pt/images/stories/agenda/2017/RISM_apresentacao_BNP2017.pdf){:blank} by Sílvia Sequeira in Portuguese.
-
-[A video overview](https://youtu.be/K34u716Uwmk){:blank} of RISM's work and the online catalog in German, part of the series Tübinger Tutorials zur Musikwissenschaft.
-
-
 # Structure of the Project
 
 ## Sponsoring Professional Associations
@@ -29,9 +21,10 @@ RISM is sponsored under the auspices of two international professional associati
 
 ## Commission Mixte
 
-The Commission Mixte consists of ten members, five each from IAML and IMS. Together with the Board of [the associations], the Commission Mixte forms the executive committee that determines the strategic goals of the organization.
+The Commission Mixte consists of ten members, five each from IAML and IMS. Together with the Board of the associations, the Commission Mixte forms the executive committee that determines the strategic goals of the organization.
 
-Members of the Commission Mixte are listed on the page about the [Associations](/organization/the-association.html).
+* IAML delegates: Mathias Auclair, Paris (France); Prof. Dr. Beatriz Magalhães Castro, Brasilia (Brazil); Dr. Rupert Ridgewell, London (UK); Dr. Barbara Wiermann, Dresden (Germany), Sonia Wronkowska, Warsaw (Poland)
+* IMS delegates: Prof. Dr. Rebekah Ahrendt, Utrecht (Netherlands); Prof. Dr. Drew Edward Davies, Chicago (USA); Prof. Dr. Dinko Fabris, Rome (Italy), Prof. Dr. Markus Grassl, Vienna (Austria); Prof. Dr. Thomas Schmidt, Manchester (UK)
 
 ## Advisory Council
 
@@ -48,3 +41,11 @@ Members of the Coordinating Committee:
 * Eliška Šedivá (National Library of the Czech Republic)
 * Sonia Rzepka (University of Warsaw, Poland)
 * Steffen Voss (Bayerische Staatsbibliothek, Germany)
+
+## Read more
+
+Read more on [Wikipedia](https://en.wikipedia.org/wiki/R%C3%A9pertoire_International_des_Sources_Musicales){:blank} in over 15 languages.
+
+[Presentation](http://www.bnportugal.pt/images/stories/agenda/2017/RISM_apresentacao_BNP2017.pdf){:blank} by Sílvia Sequeira in Portuguese.
+
+[A video overview](https://youtu.be/K34u716Uwmk){:blank} of RISM's work and the online catalog in German, part of the series Tübinger Tutorials zur Musikwissenschaft.

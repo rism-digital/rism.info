@@ -5,12 +5,7 @@ lang: en
 permalink: /organization/the-association.html
 ---
 
-Two associations have been administering the international centers overseeing the activities of the RISM network: the "RISM Digital Center Association" for the Digital Center in Bern, while the Association "Internationales Quellenlexikon der Musik" for the Editorial Center (Zentralredaktion) in Frankfurt (until the latter's recent dissolution). The Commission Mixte members are ex-officio members of both associations.
-
-## Commission Mixte
-
-* IAML delegates: Mathias Auclair, Paris (France); Prof. Dr. Beatriz Magalhães Castro, Brasilia (Brazil); Dr. Rupert Ridgewell, London (UK); Dr. Barbara Wiermann, Dresden (Germany), Sonia Wronkowska, Warsaw (Poland)
-* IMS delegates: Prof. Dr. Rebekah Ahrendt, Utrecht (Netherlands); Prof. Dr. Drew Edward Davies, Chicago (USA); Prof. Dr. Dinko Fabris, Rome (Italy), Prof. Dr. Markus Grassl, Vienna (Austria); Prof. Dr. Thomas Schmidt, Manchester (UK)
+Two associations have been administering the international centers overseeing the activities of the RISM network: the "RISM Digital Center Association" for the Digital Center in Bern, while the Association "Internationales Quellenlexikon der Musik" for the Editorial Center (Zentralredaktion) in Frankfurt (until the latter's recent dissolution). The Commission Mixte members are ex-officio members of both associations. The RISM Consortium as also an Association.
 
 # The Association "Internationales Quellenlexikon der Musik"
 
@@ -34,3 +29,7 @@ Treasurer: Jane Gottlieb, New York (USA)
 The RISM Digital Center Association is registered in Switzerland. The main funding agency of the RISM Digital Center is the [Swiss National Science Foundation](https://snf.ch).
 
 See the RISM Digital Center website for a list of its [board members](https://rism.digital/organization/committee.html).
+
+# The RISM Consortium Association
+
+See the RISM Consortium [webpage](/consortium.html) for a list of its members.
