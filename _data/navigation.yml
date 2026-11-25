@@ -4,25 +4,25 @@
     fr: "Accueil"
   link: /index.html
 - name:
-    en: "Organization"
-    de: "Unternehmen"
-    fr: "Organisation"
-  link: /organization.html
-- name:
     en: "Editorial Network"
     de: "Editorial Network"
     fr: "Editorial Network"
   link: /editorial-network.html
 - name:
-    en: "Working Groups"
-    de: "Arbeitsgruppen"
-    fr: "Groupes de travail"
-  link: /working-groups.html
-- name:
     en: "Digital Center"
     de: "Digital Center"
     fr: "Digital Center"
   link: /digital-center.html
+- name:
+    en: "Consortium"
+    de: "Consortium"
+    fr: "Consortium"
+  link: /consortium.html
+- name:
+    en: "Working Groups"
+    de: "Arbeitsgruppen"
+    fr: "Groupes de travail"
+  link: /working-groups.html
 - name:
     en: "Community"
     de: "Community"
