@@ -1,3 +1,7 @@
+{% include image file="/images/consortium/logo.png" %}
+
+<br>
+
 # Contact Information
 
 RISM Consortium

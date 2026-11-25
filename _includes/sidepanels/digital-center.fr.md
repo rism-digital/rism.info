@@ -1,3 +1,7 @@
+{% include image file="/images/digital-center/logo.png" link="https://rism.digital" %}
+
+<br>
+
 # Inforamtion de Contact
 
 Association RISM Digital Center  
