@@ -1,7 +1,11 @@
 ---
 hero_height: is-medium
+menubar: organization
 sidepanel: "sidepanels/home"
 ---
+
+{% assign menubar = layout.menubar %}
+{% if menubar == nil or menubar == blank %}{% assign menubar = page.menubar %}{% endif %}
 
 <!DOCTYPE html>
 <html>
@@ -33,6 +37,9 @@ sidepanel: "sidepanels/home"
                                         {% include homepage_navbar.html %}
                                     </div>
                                     <div class="column is-two-thirds">
+                                        {% if menubar %}{% include menubar.html %}{% endif %}
+                                    </div>
+                                    <div class="column is-two-thirds">
                                         {% include sidepanel.html sidepanel=layout.sidepanel %}
                                     </div>
                                 </div>
@@ -40,15 +47,20 @@ sidepanel: "sidepanels/home"
                         </div>
 
                         <!-- News -->
+                        {% if page.permalink == "/index.html" %}
                         <div class="content">
                             {% include latest-posts.html %}
                         </div>
+                        {% endif %}
                     </div>
 
                     <!-- Navigation and side panel on desktop and larger -->
                     <div class="column is-4-desktop is-3-widescreen is-hidden-touch side-content">
                         <div class="content">
                             {% include homepage_navbar.html %}
+                        </div>
+                        {% if menubar %}{% include menubar.html %}{% endif %}
+                        <div class="content">
                             {% include sidepanel.html sidepanel=layout.sidepanel margin="menubar" %}
                         </div>
                     </div>
