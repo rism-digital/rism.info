@@ -4,30 +4,15 @@
     fr: "Organisation"
   items:
     - name:
+        en: "Structure"
+        de: "Struktur"
+        fr: "Structure"
+      link: /organization/structure.html
+    - name:
         en: "Associations"
         de: "Vereine"
         fr: "Associations"
       link: /organization/the-association.html
-    - name:
-        en: "International Partners"
-        de: "Internationale Partner"
-        fr: "Partenaires Internationaux"
-      link: /organization/international-partners.html
-    - name:
-        en: "Internships"
-        de: "Praktikanten/Praktikantinnen"
-        fr: "Stages"
-      link: /organization/internships.html
-    - name:
-        en: "Project Structure and Funding"
-        de: "Struktur und Finanzierung"
-        fr: "Structure et Financement"
-      link: /organization/project-structure.html
-    - name:
-        en: "Who uses RISM?"
-        de: "Wer nutzt RISM?"
-        fr: "Qui utilise le RISM"
-      link: /organization/who-uses-rism.html
     - name:
         en: "Project History"
         de: "Projektgeschichte"

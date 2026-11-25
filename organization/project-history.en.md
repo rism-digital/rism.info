@@ -1,6 +1,6 @@
 ---
 title: "Project History"
-layout: organization
+layout: home-rism-info
 lang: en
 permalink: /organization/project-history.html
 ---

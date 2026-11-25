@@ -1,8 +1,9 @@
 ---
-title: RISM
-layout: organization
+title: Structure
+layout: home-rism-info
 lang: en
-permalink: /organization.html
+permalink: /organization/structure.html
+redirect_from: /organization.html
 ---
 
 The Répertoire International des Sources Musicales (RISM) - International Inventory of Musical Sources - is an international, non-profit organization that aims to comprehensively document extant musical sources worldwide. These primary sources are music manuscripts or printed music editions, writings on music theory, and libretti. They are preserved in libraries, archives, churches, schools and private collections.

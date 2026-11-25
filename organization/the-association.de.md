@@ -1,6 +1,6 @@
 ---
 title: "Verein"
-layout: organization
+layout: home-rism-info
 lang: de
 permalink: /organization/the-association.html
 ---
