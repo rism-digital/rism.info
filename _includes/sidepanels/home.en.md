@@ -1,17 +1,10 @@
-
-<article class="notification is-warning is-light">
-    <p class="has-text-weight-semibold">RISM Cataloging Guidelines</p>
-    <p>RISM's cataloging guidelines are now available at <a href="https://guidelines.rism.info">guidelines.rism.info</a>.</p>
-</article>
-
-
 ## Library Sigla
 
 [Search RISM's abbreviations](/community/sigla.html) for libraries, archives and collections with historical music holdings
 
-## RISM for Librarians
+## RISM Users
 
-Librarians, [see here](/community/rism-for-librarians.html) what RISM has to offer you
+[See who](/organization/who-uses-rism.html) uses RISM, and for librarians, [see what](/community/rism-for-librarians.html) RISM has to offer you
 
 ## Muscat
 
