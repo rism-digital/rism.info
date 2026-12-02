@@ -4,7 +4,7 @@
 
 # Contact Information
 
-RISM Consortium
+RISM Consortium  
 c/o RISM Digital Center  
 Hallwylstrasse 15  
 PO Box 286  
