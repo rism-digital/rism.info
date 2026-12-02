@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Muscat Workshop in Poznań, Polen"
+title: "Muscat-Workshop in Poznań"
 date: 2026-12-03
 lang: de
 post: true
@@ -10,17 +10,17 @@ email: 'zpanczak@nifc.pl'
 author: 'Zofia Pańczak'
 ---
 
-We have received the following from Zofia Pańczak [The Fryderyk-Chopin-Institute](https://nifc.pl/pl):
+Wir erhielten den folgenden Bericht von Zofia Pańczak [Nationales Fryderyk-Chopin-Institut Warschau](https://nifc.pl/pl):
 
-From 23 to 25 November 2026, a workshop on cataloguing musical sources in the Répertoire International des Sources Musicales (RISM) database was held in Poznań, Poland, using the latest version of the [Muscat software](https://rism.info/).
+Vom 23. bis 25. November 2026 fand in Poznań (Posen), Polen, ein Workshop zur Katalogisierung musikalischer Quellen in der Datenbank _Répertoire International des Sources Musicales_ (RISM) statt, bei dem die neueste Version der Software [_Muscat_](https://rism.info/) zum Einsatz kam.
 
-The event was organised as part of the project [_Polish Musical Culture in the European Perspective – Sources and Contexts_](https://blog.nifc.pl/en/artykul/57-polish-musical-culture-in-the-european-perspective-sources-and-contexts), implemented under the European Funds for Digital Development programme (project duration: 1 June 2025 – 30 June 2029; funding: PLN 46,808,128.87).
+Die Veranstaltung wurde im Rahmen des Projekts [_Polnische Musikkultur in europäischer Perspektive – Quellen und Kontexte_](https://blog.nifc.pl/en/artykul/57-polish-musical-culture-in-the-european-perspective-sources-and-contexts) organisiert, das im Rahmen des Programms _Europäische Fonds für digitale Entwicklung_ durchgeführt wird (Projektlaufzeit: 1. Juni 2025 – 30. Juni 2029; Fördermittel: 46.808.128,87 zloty)
 
-The project involves digitizing music collections held by more than 30 institutions. As a result, over 40,000 items will be made available in digital form. Another important aspect of the project is the creation and publication of metadata describing the digitised resources in the international RISM database, as well as providing access to a substantial number of digital scores.
+Das Projekt umfasst die Digitalisierung von Musiksammlungen aus über 30 Institutionen. Dadurch werden mehr als 40.000 Objekte in digitaler Form zugänglich gemacht. Ein weiterer wichtiger Aspekt des Projekts ist die Erstellung und Veröffentlichung von Metadaten zur Beschreibung der digitalisierten Bestände in der internationalen RISM-Datenbank sowie die Bereitstellung des Zugangs zu einer beträchtlichen Anzahl digitaler Partituren.
 
-The workshop was led by Jennifer Ward and Steffen Voss from the RISM Editorial Network, with support from Marcelina Chojecka (The Fryderyk-Chopin-Institute). The program covered topics related to cataloging music manuscripts and printed editions, composite volumes, inventories, and the creation of authority records.
+Der Workshop wurde von Jennifer Ward und Steffen Voss vom [RISM Editorial Network](https://rism.info/de/editorial-network.html) geleitet, unterstützt von Marcelina Chojecka (Nationales Fryderyk-Chopin-Institut Warschau). Das Programm umfasste Themen im Zusammenhang mit der Katalogisierung von Musikhandschriften und gedruckten Ausgaben, Sammelbänden, Bestandsverzeichnissen sowie der Erstellung von Normdatensätzen.
 
 {% include image file="/images/news/2026-12/muscat-workshop-poznan-group.jpg“ %}
-<small>Image: The participants of the workshop, courtesy of the Raczyński Library.</small>
+<small>Bild: Die Teilnehmer des Workshops, mit freundlicher Genehmigung der Raczyński-Bibliothek.</small>
 
-The Raczyński Library https://bracz.edu.pl/ provided the venue for the event and supported its organisation. Participants included representatives of institutions from Poznań and the Wielkopolska region, such as the University Library in Poznań, the Kórnik Library of the Polish Academy of Sciences, and the Museum of Musical Instruments (a branch of the National Museum in Poznań). A considerable group of students from the Institute of Musicology at Adam Mickiewicz University and from the Ignacy Jan Paderewski Academy of Music also took part in the workshop.
+Die [Raczyński-Bibliothek](https://bracz.edu.pl/) stellte die Räumlichkeiten für die Veranstaltung zur Verfügung und unterstützte deren Organisation. Zu den Teilnehmern gehörten Vertreter von Institutionen aus Posen und der Region Großpolen, darunter die Universitätsbibliothek in Posen, die Kórnik-Bibliothek der Polnischen Akademie der Wissenschaften und das Musikinstrumentenmuseum (eine Zweigstelle des Nationalmuseums in Posen). Eine große Gruppe von Studierenden des Instituts für Musikwissenschaft der Adam-Mickiewicz-Universität und der Ignacy-Jan-Paderewski-Musikakademie nahm ebenfalls an dem Workshop teil.
