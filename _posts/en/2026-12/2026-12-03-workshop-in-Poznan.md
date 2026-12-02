@@ -20,7 +20,7 @@ The project involves digitizing music collections held by more than 30 instituti
 
 The workshop was led by Jennifer Ward and Steffen Voss from the RISM Editorial Network, with support from Marcelina Chojecka (The Fryderyk-Chopin-Institute). The program covered topics related to cataloging music manuscripts and printed editions, composite volumes, inventories, and the creation of authority records.
 
-{% include image file="/images/news/2026-12/muscat-workshop-poznan-group.jpg“ %}
+{% include image file="/images/news/2026-12/muscat-workshop-poznan-group.jpg" %}
 <small>Image: The participants of the workshop, courtesy of the Raczyński Library.</small>
 
 The Raczyński Library https://bracz.edu.pl/ provided the venue for the event and supported its organisation. Participants included representatives of institutions from Poznań and the Wielkopolska region, such as the University Library in Poznań, the Kórnik Library of the Polish Academy of Sciences, and the Museum of Musical Instruments (a branch of the National Museum in Poznań). A considerable group of students from the Institute of Musicology at Adam Mickiewicz University and from the Ignacy Jan Paderewski Academy of Music also took part in the workshop.
