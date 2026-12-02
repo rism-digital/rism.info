@@ -4,7 +4,7 @@ title: 'Das neu gegründete RISM Consortium'
 date: 2026-10-01
 lang: de 
 post: true
-category: events
+category: consortium
 image: "/images/news-old-website/csm_Logo_10_a8cee15968.jpg"
 email: ''
 author: ''
