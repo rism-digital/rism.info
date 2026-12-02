@@ -10,11 +10,11 @@ email: 'zpanczak@nifc.pl'
 author: 'Zofia Pańczak'
 ---
 
-We have received the following from Zofia Pańczak [The Fryderyk-Chopin-Institute](https://nifc.pl/pl):
+We have received the following from Zofia Pańczak [The Fryderyk-Chopin-Institute](https://nifc.pl/pl){:blank}:
 
-From 23 to 25 November 2026, a workshop on cataloguing musical sources in the Répertoire International des Sources Musicales (RISM) database was held in Poznań, Poland, using the latest version of the [Muscat software](https://rism.info/).
+From 23 to 25 November 2026, a workshop on cataloguing musical sources in the Répertoire International des Sources Musicales (RISM) database was held in Poznań, Poland, using the latest version of the [Muscat software](https://rism.info/){:blank}.
 
-The event was organised as part of the project [_Polish Musical Culture in the European Perspective – Sources and Contexts_](https://blog.nifc.pl/en/artykul/57-polish-musical-culture-in-the-european-perspective-sources-and-contexts), implemented under the European Funds for Digital Development programme (project duration: 1 June 2025 – 30 June 2029; funding: PLN 46,808,128.87).
+The event was organised as part of the project [_Polish Musical Culture in the European Perspective – Sources and Contexts_](https://blog.nifc.pl/en/artykul/57-polish-musical-culture-in-the-european-perspective-sources-and-contexts){:blank}, implemented under the European Funds for Digital Development programme (project duration: 1 June 2025 – 30 June 2029; funding: PLN 46,808,128.87).
 
 The project involves digitizing music collections held by more than 30 institutions. As a result, over 40,000 items will be made available in digital form. Another important aspect of the project is the creation and publication of metadata describing the digitised resources in the international RISM database, as well as providing access to a substantial number of digital scores.
 
