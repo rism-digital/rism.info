@@ -1,0 +1,20 @@
+- label:
+    en: "Explore"
+    de: "Entdecken"
+    fr: "Découvrir"
+  items:
+    - name:
+        en: "Get Involved"
+        de: "Mitwirken?"
+        fr: "Participer"
+      link: /consortium/get-involved.html
+    - name:
+        en: "Association"
+        de: "Verein"
+        fr: "Association"
+      link: /consortium/the-association.html
+    - name:
+        en: "Roadmap"
+        de: "Fahrplan"
+        fr: "Feuille de route"
+      link: /consortium/roadmap.html

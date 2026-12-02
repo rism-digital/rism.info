@@ -1,3 +1,5 @@
+<br>
+
 {% include image file="/images/consortium/logo.png" %}
 
 <br>
