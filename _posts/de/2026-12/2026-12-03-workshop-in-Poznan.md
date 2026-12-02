@@ -20,7 +20,7 @@ Das Projekt umfasst die Digitalisierung von Musiksammlungen aus über 30 Institu
 
 Der Workshop wurde von Jennifer Ward und Steffen Voss vom [RISM Editorial Network](https://rism.info/de/editorial-network.html){:blank} geleitet, unterstützt von Marcelina Chojecka (Nationales Fryderyk-Chopin-Institut Warschau). Das Programm umfasste Themen im Zusammenhang mit der Katalogisierung von Musikhandschriften und gedruckten Ausgaben, Sammelbänden, Bestandsverzeichnissen sowie der Erstellung von Normdatensätzen.
 
-{% include image file="/images/news/2026-12/muscat-workshop-poznan-group.jpg“ %}
+{% include image file="/images/news/2026-12/muscat-workshop-poznan-group.jpg" %}
 <small>Bild: Die Teilnehmer des Workshops, mit freundlicher Genehmigung der Raczyński-Bibliothek.</small>
 
 Die [Raczyński-Bibliothek](https://bracz.edu.pl/){:blank} stellte die Räumlichkeiten für die Veranstaltung zur Verfügung und unterstützte deren Organisation. Zu den Teilnehmern gehörten Vertreter von Institutionen aus Posen und der Region Großpolen, darunter die Universitätsbibliothek in Posen, die Kórnik-Bibliothek der Polnischen Akademie der Wissenschaften und das Musikinstrumentenmuseum (eine Zweigstelle des Nationalmuseums in Posen). Eine große Gruppe von Studierenden des Instituts für Musikwissenschaft der Adam-Mickiewicz-Universität und der Ignacy-Jan-Paderewski-Musikakademie nahm ebenfalls an dem Workshop teil.
