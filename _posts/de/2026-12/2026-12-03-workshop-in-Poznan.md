@@ -10,7 +10,7 @@ email: 'zpanczak@nifc.pl'
 author: 'Zofia Pańczak'
 ---
 
-_Wir erhielten den folgenden Bericht von Zofia Pańczak ([Nationales Fryderyk-Chopin-Institut Warschau](https://nifc.pl/en//){:blank}):_
+_Wir erhielten den folgenden Bericht von Zofia Pańczak, [Nationales Fryderyk-Chopin-Institut Warschau](https://nifc.pl/en//){:blank}:_
 
 Vom 23. bis 25. November 2026 fand in Poznań (Posen), Polen, ein Workshop zur Katalogisierung musikalischer Quellen in der Datenbank _Répertoire International des Sources Musicales_ (RISM) statt, bei dem die neueste Version der Software Muscat zum Einsatz kam.
 
