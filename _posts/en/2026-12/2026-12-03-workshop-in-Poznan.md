@@ -10,9 +10,9 @@ email: 'zpanczak@nifc.pl'
 author: 'Zofia Pańczak'
 ---
 
-_We have received the following from Zofia Pańczak [The Fryderyk Chopin Institute Warsaw]_(https://nifc.pl/en//){:blank}:
+_We have received the following from Zofia Pańczak ([The Fryderyk Chopin Institute Warsaw](https://nifc.pl/en//){:blank}):_
 
-From 23 to 25 November 2026, a workshop on cataloguing musical sources in the Répertoire International des Sources Musicales (RISM) database was held in Poznań, Poland, using the latest version of the Muscat software{:blank}.
+From 23 to 25 November 2026, a workshop on cataloguing musical sources in the Répertoire International des Sources Musicales (RISM) database was held in Poznań, Poland, using the latest version of the Muscat software.
 
 The event was organised as part of the project [_Polish Musical Culture in the European Perspective – Sources and Contexts_](https://blog.nifc.pl/en/artykul/57-polish-musical-culture-in-the-european-perspective-sources-and-contexts){:blank}, implemented under the European Funds for Digital Development programme (project duration: 1 June 2025 – 30 June 2029; funding: PLN 46,808,128.87).
 
