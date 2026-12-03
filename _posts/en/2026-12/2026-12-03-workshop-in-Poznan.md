@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Muscat workshop in Poznań, Poland"
-date: 2026-12-03
+date: 2026-12-01
 lang: en
 post: true
 category: events
