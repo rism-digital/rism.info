@@ -44,6 +44,6 @@ Members of the Coordinating Committee:
 
 * JeongYoun Chang (Ewha Womans University, South Korea)
 * Christina Linklater (Harvard University, USA)
+* Alan Dergal Rautenberg (Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Germany)
+* Sonia Rzepka ([University of Warsaw, Poland](sonia.rzepka@uw.edu.pl); chair)
 * Eliška Šedivá (National Library of the Czech Republic)
-* Sonia Rzepka (University of Warsaw, Poland)
-* Steffen Voss (Bayerische Staatsbibliothek, Germany)
