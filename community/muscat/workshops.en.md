@@ -33,6 +33,9 @@ Additional workshops (on any topic) can be offered upon request. Please send an 
 
 ## Past workshops and demonstrations  
 
+* 23-25 November 2026: Muscat Workshop, [Raczyński Library, Poznań](https://rism.info/events/2026/12/03/workshop-in-Poznan.html)  
+_Jennifer Ward, SLUB Dresden/RISM Editorial Network, Steffen Voss, BSB München//RISM Editorial Network, Marcelina Chojecka, The Fryderyk Chopin Institute_  
+
 * 20 June 2026: Muscat introduction, [IAML Congress, Thessaloniki](/publications/iaml-congresses/2026.html)  
 _Jennifer Ward, SLUB Dresden/RISM Editorial Network, Balázs Mikusi, Academy of Sciences and Literature \| Mainz / RISM Editorial Network_  
 
