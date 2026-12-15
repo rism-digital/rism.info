@@ -48,5 +48,3 @@ Mitglieder des Coordinating Committee:
 * Alan Dergal Rautenberg (Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Deutschland)
 * Sonia Rzepka ([Universität Warschau, Polen](sonia.rzepka@uw.edu.pl); Chair)
 * Eliška Šedivá (Nationalbibliothek der Tschechischen Republik)
-
-* Steffen Voss (Bayerische Staatsbibliothek, Deutschland)

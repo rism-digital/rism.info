@@ -1142,7 +1142,7 @@ Wiering, Frans, Erik Bergwall, Marnix van Berchum, Werner Goebl, Peter Van Krane
 
 #### 2026  
 
-Herrmann-Schneider, Hildegard: Musik in Klöstern der Franziskanerprovinz Austria vom hl. Leopold: Territorium Österreich und Südtirol, in: LebensKunst. 800 Jahre Franz von Assisi. Katalog zur 46. Sonderausstellung des Dommuseums Salzburg, 24. Mai bis 2. November 2026 in Kooperation mit dem Verein Franziskanische Forschung, Münster, hg. v. Reinhard Gratz, Florian Mair, Benedikt Mertens, and Bernd Schmies, Salzburg 2026, S. 273-293.  
+Herrmann-Schneider, Hildegard: Musik in Klöstern der Franziskanerprovinz Austria vom hl. Leopold. Territorium Österreich und Südtirol, in: LebensKunst. 800 Jahre Franz von Assisi. Katalog zur 46. Sonderausstellung des Dommuseums Salzburg, 24. Mai bis 2. November 2026 in Kooperation mit dem Verein Franziskanische Forschung, Münster, hg. v. Reinhard Gratz, Florian Mair, Benedikt Mertens, and Bernd Schmies, Salzburg 2026, S. 273-293.  
 
 ##### Anmerkung:
 
