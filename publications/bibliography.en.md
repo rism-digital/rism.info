@@ -1159,6 +1159,11 @@ Tietz, Tabea, Linnaea Söhn, Oleksandra Bruns, Joerg Waitelonis, Etienne Posthum
 
 Wiering, Frans, Erik Bergwall, Marnix van Berchum, Werner Goebl, Peter Van Kranenburg, David Lewis, Anna Plaksin, Esperanza Rodríguez-García, David Smith, Mirjam Visscher, and David Weigl. _Making Corpus Creation in Early Music Rewarding and Effective: Finding the Optimum Between Standardisation and Autonomy._ Utrecht University, 2025. [Available online](https://doi.org/10.5281/zenodo.17543932){:blank}.  
 
+#### 2026  
+
+Herrmann-Schneider, Hildegard. "Musik in Klöstern der Franziskanerprovinz Austria vom hl. Leopold: Territorium Österreich und Südtirol." In _LebensKunst: 800 Jahre Franz von Assisi_, edited by Reinhard Gratz,
+Florian Mair, Benedikt Mertens, and Bernd Schmies, 273-293. Salzburg: Dommuseum zu Salzburg, 2026.  
+
 ##### Notes
 
 You can find out more about the work of RISM from the following publications:
