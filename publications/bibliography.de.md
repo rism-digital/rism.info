@@ -1140,6 +1140,10 @@ Wiering, Frans (Hrsg.): Making Corpus Creation in Early Music Rewarding and Effe
 
 Wiering, Frans, Erik Bergwall, Marnix van Berchum, Werner Goebl, Peter Van Kranenburg, David Lewis, Anna Plaksin, Esperanza Rodríguez-García, David Smith, Mirjam Visscher und David Weigl: Making Corpus Creation in Early Music Rewarding and Effective: Finding the Optimum Between Standardisation and Autonomy, Utrecht University, 2025. [Online verfügbar](https://doi.org/10.5281/zenodo.17543932){:blank} 
 
+#### 2026  
+
+Herrmann-Schneider, Hildegard: Musik in Klöstern der Franziskanerprovinz Austria vom hl. Leopold. Territorium Österreich und Südtirol, in: LebensKunst. 800 Jahre Franz von Assisi. Katalog zur 46. Sonderausstellung des Dommuseums Salzburg, 24. Mai bis 2. November 2026 in Kooperation mit dem Verein Franziskanische Forschung, Münster, hg. v. Reinhard Gratz, Florian Mair, Benedikt Mertens, and Bernd Schmies, Salzburg 2026, S. 273-293.  
+
 ##### Anmerkung:
 
 Weitere Informationen über die Arbeit des RISM bieten folgende Publikationen:

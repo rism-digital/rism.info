@@ -9,7 +9,7 @@ image: "/images/news/2026-11/Weber_Missa.jpg"
 email: 'posta-soack@ceskearchivy.cz'
 author: 'Markéta Valíková'
 ---
-_Den folgenden Beitrag haben wir von Markéta Valíková erhalten (Nationalbibliothek der Tschechischen Republik, Staatliches Archiv Třeboň._
+_Den folgenden Beitrag haben wir von Markéta Valíková erhalten (Nationalbibliothek der Tschechischen Republik, Staatliches Archiv Třeboň)._
  
 Das Staatliche Archiv in Třeboň, Zweigstelle Schloss Český Krumlov (RISM Bibliothekssigel: CZ-K; [RISM Online](https://rism.online/institutions/30000183){:blank} \| [RISM Catalog](https://opac.rism.info/id/rismauthorities/rismks30000183){:blank}) beherbergt eines der bemerkenswertesten Musikarchive in der Tschechischen Republik, wenn nicht sogar in Zentraleuropa: die _Musiksammlung von Český Krumlov 1596-2000_. Sie zeichnet sich durch Umfang, Alter und Bestand an Werken bedeutender Komponisten aus. 26 Abteilungen umfassen Opern, Oratorien, Ballette, Symphonien, musiktheoretische Schriften, Kirchenmusik und Werke für Klavier. Darunter befinden sich Autographen italienischer Opern aus dem späten 17. Jahrhundert, Musikdrucke aus dem späten 16. und frühen 17. Jahrhundert und Kompositionen, die Mitgliedern der Familie Schwarzenberg zugeeignet worden waren, etwa von Komponisten wie Carl Maria von Weber und Michael Haydn. Die heute in Schloss Český Krumlov aufbewahrte Sammlung entstand zwischen dem 17. und 20. Jahrhundert, wobei die meisten Kompositionen aus der zweiten Hälfte des 18. und der ersten Hälfte des 19. Jahrhunderts stammen, und umfasst insgesamt 7.087 Einheiten an Handschriften und Musikdrucken.
  
