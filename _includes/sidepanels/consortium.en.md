@@ -14,4 +14,4 @@ PO Box 286
 Switzerland  
 
 [https://rism.info/consortium](https://rism.info/consortium)  
-[info@rism.digital](mailto:info@rism.digital)
+[consortium@rism.info](mailto:consortium@rism.info)

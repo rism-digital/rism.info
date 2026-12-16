@@ -146,3 +146,29 @@ $content-heading-color: config.$content-heading-color;
 .news-pagination {
     margin-top: 0.75rem;
 }
+
+
+
+.institution-table {
+  table-layout: fixed;
+}
+
+.institution-table td {
+  width: 33%;
+  border: none !important;
+  vertical-align: top;
+  text-align: center;
+  padding: 1.5rem !important;
+}
+
+.institution-table img {
+  width: 240px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.institution-table p {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  text-align: center;
+}

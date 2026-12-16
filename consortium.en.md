@@ -7,7 +7,9 @@ permalink: /consortium.html
 
 # Welcome to the RISM Consortium
 
-The RISM Consortium is an international [Association](/consortium/the-association.html) established on
+The RISM International Consortium is a newly created entity that brings together relevant institutions from around the world to support the work of the RISM Editorial Network and the RISM Digital Center. 
+
+It is incorporated as international [Association](/consortium/the-association.html) established on
 24 September 2026 in Żelazowa Wola, Poland, with its registered office
 in Bern, Switzerland.
 
@@ -31,14 +33,51 @@ of personnel resources.
 
 <!--## Individual member institutions-->
 
-* Eda Kuhn Loeb Music Library, Harvard University
-* Fryderyk-Chopin-Institut, Warschau  
-* Internationale Stiftung Mozarteum, Salzburg  
-* Národní knihovna České republiky, Prag  
-* Stanford University Libraries
-* Swiss National Library 
-* University of Toronto Libraries  
-* Yale University Library 
+<div class="table-container">
+    <table class="table is-fullwidth institution-table">
+        <tbody>
+            <tr>
+                <td>
+                    <img src="/images/consortium/logos/harvard.png" alt="Harvard University">
+                    <!--<p>Eda Kuhn Loeb Music Library, Harvard University</p>-->
+                </td>
+                <td>
+                    <img src="/images/consortium/logos/chopin.svg" alt="Chopin Institute">
+                    <!--<p>Fryderyk-Chopin-Institut, Warsaw</p>-->
+                </td>
+                <td>
+                    <img src="/images/consortium/logos/mozarteum.jpg" alt="Mozarteum">
+                    <!--<p>Internationale Stiftung Mozarteum, Salzburg</p>-->
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="/images/consortium/logos/nkp.png" alt="National Library of the Czech Republic">
+                    <!--<p>Národní knihovna České republiky, Prague</p>-->
+                </td>
+                <td>
+                    <img src="/images/consortium/logos/stanford.png" alt="Stanford University Libraries">
+                    <!--<p>Stanford University Libraries</p>-->
+                </td>
+                <td>
+                    <img src="/images/consortium/logos/swiss-national-library.png" alt="Swiss National Library">
+                    <!--<p>Swiss National Library</p>-->
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="/images/consortium/logos/toronto.png" alt="University of Toronto Libraries">
+                    <!--<p>University of Toronto Libraries</p>-->
+                </td>
+                <td>
+                    <img src="/images/consortium/logos/yale.png" alt="Yale University Library">
+                    <!--<p>Yale University Library</p>-->
+                </td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
 
 <!-- *<span>*</span> founding members*-->
 
