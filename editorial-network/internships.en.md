@@ -1,8 +1,9 @@
 ---
 title: "Internships"
-layout: organization
+layout: editorial-network
 lang: en
-permalink: /organization/internships.html
+permalink: /editorial-network/internships.html
+redirect_from: /organization/internships.html
 ---
 
 # Internships at the RISM Editorial Network

@@ -1,0 +1,10 @@
+- label:
+    en: "Explore"
+    de: "Entdecken"
+    fr: "Découvrir"
+  items:
+    - name:
+        en: "Internships"
+        de: "Praktikanten/Praktikantinnen"
+        fr: "Stages"
+      link: /editorial-network/internships.html

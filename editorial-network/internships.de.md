@@ -1,8 +1,9 @@
 ---
 title: "Praktikum"
-layout: organization
+layout: editorial-network
 lang: de
-permalink: /organization/internships.html
+permalink: /editorial-network/internships.html
+redirect_from: /organization/internships.html
 ---
 
 # Ein Praktikum im RISM Editorial Network
