@@ -15,6 +15,7 @@ gem "rism-theme", git: "https://github.com/rism-digital/rism-theme", branch: "ma
 
 # If you have any plugins, put them here!
 group :jekyll_plugins do
+  gem "bigdecimal"
   gem "jekyll-feed"
   gem "jekyll-paginate-v2"
   gem "jekyll-polyglot"
